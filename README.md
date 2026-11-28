@@ -4,9 +4,9 @@ A responsive, single-page portfolio website built with HTML, CSS, and vanilla Ja
 
 ## 1. Personalize before publishing
 Open `index.html` and replace these placeholders in the Contact section:
-- `YOUR_EMAIL@example.com`
-- `YOUR-LINKEDIN`
-- `YOUR-GITHUB`
+- `ardhibagusk@gmail.com`
+- `https://www.linkedin.com/in/ardhi-bagus-kartiko-54759a175/`
+- `(https://github.com/ardhikartiko10?tab=repositories)`
 
 You can also update the role titles, project descriptions, and any experience details so they precisely match your CV and the work you are comfortable sharing publicly.
 
